@@ -7,8 +7,9 @@ class commander(Node):
     def __init__(self):
         super().__init__('cmd')
 
+        self.create_publisher(AckermannDriveStamped, '/drive', 1)
         """
-        Define publisher and subscriber
+        Create a subscriber for receiving keyboard messages
         """
 
     def key_callback(self, key_msg):
@@ -23,5 +24,8 @@ class commander(Node):
 
 def main():
     """
+
     Create Node spin here
+
+
     """
