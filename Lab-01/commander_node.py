@@ -13,7 +13,7 @@ class commander(Node):
         """
 
     def key_callback(self, key_msg):
-        if key_msg.code == # 273 #:
+        if key_msg.code == # key code #:
             drive_msg = AckermannDriveStamped()
             drive_msg.drive.speed = 1.0
             """
